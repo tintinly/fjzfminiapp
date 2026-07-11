@@ -73,28 +73,30 @@
     "@vue/shared": "^3.0.0",
     "core-js": "^3.6.5",
     "flyio": "^0.6.2",
+    "jsencrypt": "^3.3.2",
     "vue": "^2.6.11",
     "vuex": "^3.2.0"
   },
   "devDependencies": {
     "@dcloudio/types": "^3.3.2",
-    "@dcloudio/uni-automator": "^2.0.2-5010520260709001",
-    "@dcloudio/uni-cli-i18n": "^2.0.2-5010520260709001",
-    "@dcloudio/uni-cli-shared": "^2.0.2-5010520260709001",
+    "@dcloudio/uni-automator": "2.0.2-5010520260709001",
+    "@dcloudio/uni-cli-i18n": "2.0.2-5010520260709001",
+    "@dcloudio/uni-cli-shared": "2.0.2-5010520260709001",
     "@dcloudio/uni-helper-json": "*",
-    "@dcloudio/uni-migration": "^2.0.2-5010520260709001",
-    "@dcloudio/uni-template-compiler": "^2.0.2-5010520260709001",
-    "@dcloudio/vue-cli-plugin-hbuilderx": "^2.0.2-5010520260709001",
-    "@dcloudio/vue-cli-plugin-uni": "^2.0.2-5010520260709001",
-    "@dcloudio/vue-cli-plugin-uni-optimize": "^2.0.2-5010520260709001",
-    "@dcloudio/webpack-uni-mp-loader": "^2.0.2-5010520260709001",
-    "@dcloudio/webpack-uni-pages-loader": "^2.0.2-5010520260709001",
+    "@dcloudio/uni-migration": "2.0.2-5010520260709001",
+    "@dcloudio/uni-template-compiler": "2.0.2-5010520260709001",
+    "@dcloudio/vue-cli-plugin-hbuilderx": "2.0.2-5010520260709001",
+    "@dcloudio/vue-cli-plugin-uni": "2.0.2-5010520260709001",
+    "@dcloudio/vue-cli-plugin-uni-optimize": "2.0.2-5010520260709001",
+    "@dcloudio/webpack-uni-mp-loader": "2.0.2-5010520260709001",
+    "@dcloudio/webpack-uni-pages-loader": "2.0.2-5010520260709001",
     "@vue/cli-plugin-babel": "~4.5.19",
     "@vue/cli-service": "~4.5.19",
-    "babel-plugin-import": "^1.11.0",
-    "cross-env": "^7.0.2",
-    "jest": "^25.4.0",
+    "babel-plugin-import": "1.13.8",
+    "cross-env": "7.0.3",
+    "jest": "25.5.4",
     "postcss-comment": "^2.0.0",
+    "sass": "^1.101.0",
     "vue-template-compiler": "^2.6.11"
   },
   "browserslist": [
@@ -103,5 +105,8 @@
   ],
   "uni-app": {
     "scripts": {}
+  },
+  "overrides": {
+    "postcss-urlrewrite": "0.3.0"
   }
 }

@@ -1,16 +1,311 @@
 {
 	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
 		{
-			"path": "pages/index/index",
+			"path" : "pages/judgelogin/judgelogin",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/home/home",
 			"style": {
-				"navigationBarTitleText": "uni-app"
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/my",
+			"style": {
+				"navigationBarTitleText": "个人中心",
+				"navigationStyle": "custom"
+			}
+		},		
+		{
+			"path": "pages/mydetail/mydetail",
+			"style": {
+				"navigationBarTitleText": "个人信息"
+			}
+		},
+		{
+			"path": "pages/placeorder/placeorder",
+			"style": {
+				"navigationBarTitleText": "下单"
+			}
+		},
+		{
+			"path": "pages/selectproject/selectproject",
+			"style": {
+				"navigationBarTitleText": "查询任务"
+			}
+		},
+		{
+			"path": "pages/folder/folder",
+			"style": {
+				"navigationBarTitleText": "点位信息"
+			}
+		},
+		{
+			"path": "pages/order/order",
+			"style": {
+				"navigationBarTitleText": "样品信息"
+			}
+		},
+		{
+            "path" : "pages/entrust/entrust",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "检测委托"
+            }
+            
+        },
+		{
+            "path" : "pages/customerservice/customerservice",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "客服"
+            }
+            
+        },
+		{
+            "path" : "pages/cancelacount/cancelacount",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+				"navigationBarTitleText": "账号注销"
+            }
+            
+        },
+		{
+            "path" : "pages/selectorder/selectorder",
+            "style" :                                                                                    
+            {
+				"navigationBarTitleText": "我的订单"
+				// "navigationStyle": "custom"
+            }
+            
+        },
+		{
+            "path" : "pages/todo/todo",
+            "style" :                                                                                    
+            {
+				"navigationBarTitleText": "提示"
+            }
+            
+        },
+		{
+            "path" : "pages/projectdetail/projectdetail",
+            "style" :                                                                                    
+            {
+				"navigationBarTitleText": "任务详情"
+            }
+            
+        },
+		// {
+		//     "path" : "pages/reportdetail/reportdetail",
+		//     "style" :                                                                                    
+		//     {
+		// 		"navigationBarTitleText": "报告详情"
+		//     }
+		// },{
+		//     "path" : "pages/runfiledetail/runfiledetail",
+		//     "style" :                                                                                    
+		//     {
+		// 		"navigationBarTitleText": "批文件详情"
+		//     }
+		// },
+		// {
+		//     "path" : "pages/runaudit/runaudit",
+		//     "style" :                                                                                    
+		//     {
+		// 		"navigationBarTitleText": "分析批详情"
+		//     }
+		// },
+		{
+            "path" : "pages/option/option",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "设置"
+            }
+            
+        },
+		{
+            "path" : "pages/about/about",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "关于xx",
+                "enablePullDownRefresh": false
+            }
+            
+        },
+		{
+            "path" : "pages/selectentrust/selectentrust",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "我的委托",
+                "enablePullDownRefresh": false
+            }
+            
+        },
+		{
+            "path" : "pages/feedback/feedback",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "反馈与建议",
+                "enablePullDownRefresh": false
+            }
+            
+        },
+		{
+            "path" : "pages/orderdetail/orderdetail",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "订单详情",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom",
+				"backgroundColorTop": "#3881ed"
+            }
+        },
+		{
+            "path" : "pages/entrustdetail/entrustdetail",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "委托详情",
+                "enablePullDownRefresh": false
+            }
+            
+        },
+		{
+            "path" : "pages/ordercomment/ordercomment",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom",
+				"backgroundColorTop": "#3881ed"
+            }
+        },
+		{
+            "path" : "pages/selectinvoice/selectinvoice",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "发票记录",
+                "enablePullDownRefresh": false
+            }
+            
+        },
+		{
+            "path" : "pages/invoicedetail/invoicedetail",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom",
+				"backgroundColorTop": "#3881ed"
+            }
+            
+        },
+        {
+        	"path" : "pages/limslogin/limslogin", 
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "xx检测环境监测业务管理系统",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/selecttodo/selecttodo",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "待办"
+        	}
+        },
+        {
+        	"path" : "pages/todoaudit/todoaudit",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "审批",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/queryproject/queryproject",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "任务查询",
+				 "enablePullDownRefresh": true
+        	}
+        },
+		{
+			"path" : "pages/querycontract/querycontract",
+			"style" : 
+			{
+				"navigationBarTitleText" : "合同查询",
+				 "enablePullDownRefresh": true
+			}
+		},
+		{
+			"path" : "pages/contractdetail/contractdetail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "合同详情"
+			}
+		},
+		{
+			"path" : "pages/queryinvoice/queryinvoice",
+			"style" : 
+			{
+				"navigationBarTitleText" : "发票查询",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path" : "pages/querypayment/querypayment",
+			"style" : 
+			{
+				"navigationBarTitleText" : "回款查询",
+				"enablePullDownRefresh": true
 			}
 		}
-	],
+    ],
 	"globalStyle": {
+		"autoscan":true, // easycom组件模式
 		"navigationBarTextStyle": "black",
 		"navigationBarTitleText": "uni-app",
-		"navigationBarBackgroundColor": "#F8F8F8",
-		"backgroundColor": "#F8F8F8"
-	}
+		"navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#ffffff"
+		
+		// "backgroundColorTop": "#6b6b6c", // 下拉时上部背景颜色
+		// "backgroundColorBottom": "#e9f654"   // 上拉时下部背景颜色
+	},
+	"tabBar": {
+	  "color": "#B0B0B0",
+	  "selectedColor": "#4aa1ed",
+	  // "backgroundColor": " #f7f7f7",
+	  "backgroundColor": " #ffffff",
+	  "borderStyle": "black",
+	  "list": [
+	    {
+	      "pagePath": "pages/home/home",
+	      "text": "首页",
+	      "iconPath": "static/tabbar-icons/unSelected-icons/home.png",
+	      "selectedIconPath": "static/tabbar-icons/selected-icons/home.png"
+	    },
+	    {
+	      "pagePath": "pages/my/my",
+	      "text": "我的",
+	      "iconPath": "static/tabbar-icons/unSelected-icons/user.png",
+	      "selectedIconPath": "static/tabbar-icons/selected-icons/user.png"
+	    }
+	  ]
+	},
+	"uniIdRouter": {}
 }
